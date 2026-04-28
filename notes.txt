@@ -1,0 +1,2 @@
+Validate final PCB, order parts and pcb
+start writing code for stm32
