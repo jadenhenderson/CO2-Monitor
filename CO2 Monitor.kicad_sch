@@ -3349,7 +3349,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal"
+		(property "Footprint" "10164359_00011LF:AMPHENOL_10164359-00011LF"
 			(at 158.75 34.29 0)
 			(effects
 				(font
